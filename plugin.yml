@@ -1,0 +1,19 @@
+name: CustomItemLoader
+author: alvin0319
+main: alvin0319\CustomItemLoader\CustomItemLoader
+version: 3.1.0
+api: 5.0.0
+
+load: STARTUP
+
+depend:
+  - Customies
+
+extensions:
+  Core: ">=8.0"
+
+permissions:
+  customitemloader.command.rsc:
+    default: op
+  customitemloader.command:
+    default: op

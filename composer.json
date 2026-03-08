@@ -1,0 +1,37 @@
+{
+    "name": "fallentech/customitemloader",
+    "description": "customitemloader plugin",
+    "type": "library",
+    "license": "GPL-3.0-only",
+    "autoload": {
+        "psr-4": {
+            "Fallentech\\Customitemloader\\": "src/"
+        }
+    },
+	"config": {
+		"platform": {
+			"php": "8.1"
+		},
+		"sort-packages": true
+	},
+    "minimum-stability": "dev",
+    "require": {
+		"fallentech/customies": "dev-master"
+	},
+	"repositories": [
+		{
+			"type": "vcs",
+			"url": "https://github.com/FallentechPE/Customies.git"
+		}
+	],
+	"require-dev": {
+		"php": "^8.0",
+		"pocketmine/pocketmine-mp": "^5.3.0",
+		"phpstan/phpstan": "1.10.25"
+	},
+	"scripts": {
+		"update-codegen": [
+			"@php vendor/pocketmine/pocketmine-mp/build/generate-registry-annotations.php src"
+		]
+	}
+}
